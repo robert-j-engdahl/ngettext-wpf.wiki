@@ -8,6 +8,7 @@ Same as above, but content files are only considered from the project being publ
 
 Inspired by this https://github.com/dotnet/sdk/pull/1246 you may add the following to your csproj
 
-<Content Include="..\..\..\Utilities\CommonUtilities\Locale\**\*.mo" Link="Locale\%(RecursiveDir)%(Filename)%(Extension)">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-</Content>
+
+`<Content Include="..\..\..\Utilities\CommonUtilities\Locale\**\*.mo" Link="Locale\%(RecursiveDir)%(Filename)%(Extension)">`
+      `<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>`
+`</Content>`
